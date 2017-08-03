@@ -1,11 +1,12 @@
-#### Chrome Button for IFTTT - Intresting Tips
+
+#### Hash Button for IFTTT - Intresting Tips
 * [makeuseof.com 9-easy-ifttt-button-tricks-quickly-automate-life](http://www.makeuseof.com/tag/9-easy-ifttt-button-tricks-quickly-automate-life/)
 * [gizmodo.com 15-clever-recipes-to-try-with-ifttts-new-do-apps-1686946276](http://fieldguide.gizmodo.com/15-clever-recipes-to-try-with-ifttts-new-do-apps-1686946276)
 
-## How to setup Chrome Button for IFTTT, a Chrome Extension for IFTTT - unofficial ?
+## How to setup Hash Button for IFTTT, a Chrome Extension for IFTTT - unofficial ?
 
-## Install Chrome Button for IFTTT - unofficial
-* [Click on **ADD TO CHROME**](https://chrome.google.com/webstore/detail/chrome-button-for-ifttt-u/komgjgehifckemhnghbjkecolfamhhpb)
+## Install Hash Button for IFTTT - unofficial
+* [Click on **ADD TO CHROME**](https://chrome.google.com/webstore/detail/hash-button-for-ifttt-uno/komgjgehifckemhnghbjkecolfamhhpb)
 * Click on **Add extension**
 
 ## How to setup IFTTT Webhooks channel ?
@@ -13,11 +14,11 @@
 
 2. You can see the description of the Webhooks channel along with a connect button in it. Go head and click on **connect**. You will get a page consisting of some descriptions about triggers and actions
 
-3. Go to **setting** in that page where you can see your account information
+3. Go to **setting** in that page where you can see your account informations
 
 4. From the account info section you can see there are three lines which describes your username, your URL link and your status.The moment when you connect to Webhooks channel it will generate a unique key.You can get the key from the URL link which is at last of the link.
 
-![Account info image](https://github.com/rj-vinodh/Chrome-Buttons-for-IFTTT/raw/gh-pages/account.png)
+![Account info image](account.png)
 For example,the key from the url https://maker.ifttt.com/use/cAFsrJxxxxxxxxxxxx4kRI is **cAFsrJxxxxxxxxxxxx4kRI**
 
     Everytime you disconnect and connect your Webhooks your key gets changed
@@ -72,6 +73,7 @@ Go to [**IFTTT**](https://ifttt.com/discover) home page and go to myapplet and c
 ***Voila! you will get mail to your registered mail Id.***
 ### Quick overview of Extension in slides
 ![Extension Overview](https://github.com/rj-vinodh/Chrome-Buttons-for-IFTTT/blob/gh-pages/slide3.gif)
+
 
 ## Conclusion
 And that's it, you are now ready to get going with IFTTT and 
